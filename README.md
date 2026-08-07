@@ -1,4 +1,4 @@
-# 📝 Todo List
+# 📝 TaskFlow
 
 A modern Todo List application built with JavaScript as part of The Odin Project. Organize tasks into projects, manage priorities, track due dates, and keep your workflow organized through a clean, responsive interface.
 
