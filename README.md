@@ -9,7 +9,7 @@ A modern Todo List application built with JavaScript as part of The Odin Project
 
 ## 🚀 Live Demo
 
-🔗 https://atulrawat4903.github.io/Todo-List/
+🔗 https://atulrawat4903.github.io/TaskFlow/
 
 ## ✨ Features
 
