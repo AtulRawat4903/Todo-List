@@ -1,1 +1,61 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Todo List</title><link id="favicon" rel="icon" type="image/svg+xml"><script defer="defer" src="main.js"></script></head><body><div id="app"><aside id="sidebar"><h2>Projects</h2><div id="project-list"></div><button id="new-project-btn">+ New Project</button></aside><main id="main-content"><header id="main-header"><div class="header-brand"><img alt="TaskFlow Logo" id="logo"><div class="brand-text"><h1>TaskFlow</h1><p>Stay organized. Get things done.</p></div></div><button id="new-todo-btn">+ New Todo</button></header><h2 id="project-title"></h2><div id="todo-list"></div></main><dialog id="todo-dialog"><form id="todo-form"><h2>New Todo</h2><label for="title">Title</label> <input id="title" required> <label for="description">Description</label> <textarea id="description" rows="4"></textarea> <label for="due-date">Due Date</label> <input type="date" id="due-date" required min="2020-01-01" max="2100-12-31"> <label for="priority">Priority</label> <select id="priority"><option>Low</option><option>Medium</option><option>High</option></select><div class="dialog-buttons"><button type="button" id="cancel-btn">Cancel</button> <button type="submit">Add Todo</button></div></form></dialog><dialog id="project-dialog"><form id="project-form"><h2>New Project</h2><label for="project-name">Project Name</label> <input id="project-name" required><div class="dialog-buttons"><button type="button" id="cancel-project-btn">Cancel</button> <button type="submit">Create</button></div></form></dialog><dialog id="delete-project-dialog"><h2>Delete Project</h2><p id="delete-project-message"></p><div class="dialog-buttons"><button id="cancel-delete-project-btn" class="cancel-btn" type="button">Cancel</button> <button id="confirm-delete-project-btn" type="button">Delete</button></div></dialog></div></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>TaskFlow</title>
+    <link id="favicon" rel="icon" type="image/svg+xml">
+    <script defer="defer" src="main.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <aside id="sidebar">
+            <h2>Projects</h2>
+            <div id="project-list"></div><button id="new-project-btn">+ New Project</button>
+        </aside>
+        <main id="main-content">
+            <header id="main-header">
+                <div class="header-brand"><img alt="TaskFlow Logo" id="logo">
+                    <div class="brand-text">
+                        <h1>TaskFlow</h1>
+                        <p>Stay organized. Get things done.</p>
+                    </div>
+                </div><button id="new-todo-btn">+ New Todo</button>
+            </header>
+            <h2 id="project-title"></h2>
+            <div id="todo-list"></div>
+        </main>
+        <dialog id="todo-dialog">
+            <form id="todo-form">
+                <h2>New Todo</h2><label for="title">Title</label> <input id="title" required> <label
+                    for="description">Description</label> <textarea id="description" rows="4"></textarea> <label
+                    for="due-date">Due Date</label> <input type="date" id="due-date" required min="2020-01-01"
+                    max="2100-12-31"> <label for="priority">Priority</label> <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+                <div class="dialog-buttons"><button type="button" id="cancel-btn">Cancel</button> <button
+                        type="submit">Add Todo</button></div>
+            </form>
+        </dialog>
+        <dialog id="project-dialog">
+            <form id="project-form">
+                <h2>New Project</h2><label for="project-name">Project Name</label> <input id="project-name" required>
+                <div class="dialog-buttons"><button type="button" id="cancel-project-btn">Cancel</button> <button
+                        type="submit">Create</button></div>
+            </form>
+        </dialog>
+        <dialog id="delete-project-dialog">
+            <h2>Delete Project</h2>
+            <p id="delete-project-message"></p>
+            <div class="dialog-buttons"><button id="cancel-delete-project-btn" class="cancel-btn"
+                    type="button">Cancel</button> <button id="confirm-delete-project-btn" type="button">Delete</button>
+            </div>
+        </dialog>
+    </div>
+</body>
+
+</html>
